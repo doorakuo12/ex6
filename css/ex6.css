@@ -45,6 +45,7 @@ header{
     display:flex;
 }
 
+
 /*logo*/
 .logo{
     flex:1;
@@ -128,6 +129,7 @@ section{
     width: 80%;
     margin: auto;
     margin-top: 30px;
+    background: rgb(255, 255, 255);
 }
 
 section h1{
@@ -284,7 +286,7 @@ body{
 }
 
 .menu svg{
-    stroke: rgba(60, 42, 28, 1);
+    stroke: rgb(66, 228, 177);
 }
 
 /*nav*/
