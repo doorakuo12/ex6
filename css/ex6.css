@@ -1,20 +1,17 @@
 @import url('https://fonts.googleapis.com/css2?family=Moirai+One&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital@0;1&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Slackey&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@100..900&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@200..900&display=swap');
 
 :root{
     --white:rgba(255, 255, 255, 1);
-    --white_alpha:rgba(255, 255, 255, 0.3);
-    --themecolor:rgba(254, 250, 224, 1);
+    --white_alpha:rgba(255, 255, 255, 0.925);
+    --themecolor:rgb(255, 255, 255);
     
-    --textcolor:rgba(189, 108, 37, 1);
-    --textcolor_l:rgba(188, 108, 37, .3);
-    --textcolor_d:rgba(60, 42, 28, 1);
-    --textcolor_h:rgba(240, 180, 40, 1);
-    --textshadow:rgba(60, 42, 28, 0.5);
-
-    --swiper-theme-color:rgba(188, 108, 37, 1);
+    --textcolor:rgb(66, 228, 177);
+    --textcolor_l:rgb(255, 255, 255);
+    --textcolor_d:rgb(255, 121, 228);
+    --textcolor_h:rgb(255, 194, 102);
 }
 
 body{
@@ -24,7 +21,6 @@ body{
     color:var(--textcolor);
     background: var(--themecolor);
     font-family: "Montserrat", "Noto Sans TC", sans-serif;
-	/*font-family: "Montserrat", "Noto Serif TC", sans-serif;*/
 }
 
 ::selection{
@@ -78,6 +74,7 @@ nav a{
     flex:0 0 10%;
     padding: 15px;
     font-weight: bold;
+    color:rgb(255, 255, 255);
 }
 
 /*swiper*/
@@ -137,6 +134,7 @@ section h1{
     flex:1;
     text-align: center;
     font-family: "Moirai One", system-ui;
+    color:rgb(255, 121, 228);
 }
 
 /*aside*/
@@ -173,6 +171,7 @@ article{
 	flex:1;
     height: auto;
     overflow: hidden;
+    color: rgb(255, 194, 102);
 }
 
 /*content*/
@@ -238,8 +237,8 @@ article{
     border-radius: 50%;
     text-align: center;
     line-height:50px;
-    background:var(--textcolor);
-    color:var(--white);
+    background:rgb(66, 228, 177);
+    color:rgb(255, 255, 255);
 }
 
 .totopbt a:hover{
