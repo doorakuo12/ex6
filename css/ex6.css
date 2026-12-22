@@ -75,7 +75,7 @@ nav a{
     flex:0 0 10%;
     padding: 15px;
     font-weight: bold;
-    color:rgb(255, 255, 255);
+    color: #ffffff;;
 }
 
 /*swiper*/
@@ -173,7 +173,7 @@ article{
 	flex:1;
     height: auto;
     overflow: hidden;
-    color: rgb(255, 194, 102);
+    color: rgb(255, 194, 101);
 }
 
 /*content*/
